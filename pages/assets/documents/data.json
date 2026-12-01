@@ -2172,7 +2172,7 @@
       "@type": "dcat:Dataset",
       "title": "Real Estate Across the United States (REXUS) Inventory (Building)",
       "description": "Real Estate Across the United States (REXUS) is the primary tool used by PBS to track and manage the government's real property assets and to store inventory data, building data, customer data, and lease information. STAR manages aspects of real property space management, including identification of all building space and daily management of 22,000 assignments for all property to its client Federal agencies. This data set contains PBS building inventory that consists of both owned and leased buildings with active and excess status.",
-      "modified": "2026-11-02T14:42:28.177Z",
+      "modified": "2026-12-01T14:10:40.280Z",
       "accessLevel": "public",
       "identifier": "GSA-25251",
       "dataQuality": true,
@@ -2202,7 +2202,7 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/csv",
           "title": "data_gov_bldg_rexus.csv",
-          "downloadURL": "https://inventory.data.gov/dataset/04247624-1d6b-4e03-84eb-9eda1a6ea638/resource/1749de8d-0e60-4ad1-a31d-541a5da965d8/download/data_gov_bldg_rexus.csv",
+          "downloadURL": "https://inventory.data.gov/dataset/04247624-1d6b-4e03-84eb-9eda1a6ea638/resource/20b02841-4e8a-4b24-9dcb-93ac657cd549/download/data_gov_bldg_rexus.csv",
           "license": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
@@ -2229,7 +2229,7 @@
       "@type": "dcat:Dataset",
       "title": "Real Estate Across the United States (REXUS) (Lease)",
       "description": "Real Estate Across the United States (REXUS) is the primary tool used by PBS to track and manage the government's real property assets and to store inventory data, building data, customer data, and lease information. STAR manages aspects of real property space management, including identification of all building space and daily management of 22,000 assignments for all property to its client Federal agencies. This data set contains PBS building inventory that consists of both owned and leased buildings with active and excess status.",
-      "modified": "2026-11-02T14:41:27.992Z",
+      "modified": "2026-12-01T14:10:08.022Z",
       "accessLevel": "public",
       "identifier": "GSA-25261",
       "dataQuality": true,
@@ -2253,7 +2253,7 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/csv",
           "title": "data_gov_lse_rexus.csv",
-          "downloadURL": "https://inventory.data.gov/dataset/2cdc97b5-3029-4ec3-b3bf-baec7948bad1/resource/32478ec5-a9ee-40f2-80b1-6a0c4557a115/download/data_gov_lse_rexus.csv",
+          "downloadURL": "https://inventory.data.gov/dataset/2cdc97b5-3029-4ec3-b3bf-baec7948bad1/resource/ce340d31-32dc-4224-a76d-42e70eea6b11/download/data_gov_lse_rexus.csv",
           "license": "http://www.usa.gov/publicdomain/label/1.0/"
         }
       ],
@@ -8648,7 +8648,7 @@
       "@type": "dcat:Dataset",
       "title": "GSA Enterprise Data Inventory (EDI)",
       "description": "GSA Enterprise Data Inventory (EDI)",
-      "modified": "2026-11-23T14:14:10.013Z",
+      "modified": "2026-11-30T14:11:49.266Z",
       "accessLevel": "public",
       "identifier": "GSA-2015-11-13-01",
       "dataQuality": true,
@@ -8672,8 +8672,8 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/json",
-          "title": "11.23.26data.json",
-          "downloadURL": "https://inventory.data.gov/dataset/acf8e47e-24d2-4e4d-a786-847643f101fd/resource/a0ec50f4-9f03-45f5-897b-e3eee8f6bcde/download/11.23.26data.json",
+          "title": "11.30.26data.json",
+          "downloadURL": "https://inventory.data.gov/dataset/acf8e47e-24d2-4e4d-a786-847643f101fd/resource/cadf8eec-03f3-4fcb-af7e-baebf4166398/download/11.30.26data.json",
           "license": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
