@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.0)
+    addressable (2.9.1)
       public_suffix (>= 2.0.2, < 8.0)
     bigdecimal (3.2.3)
     colorator (1.1.0)
@@ -75,17 +75,17 @@ GEM
       rb-inotify (~> 0.9, >= 0.9.10)
     mercenary (0.4.0)
     mini_portile2 (2.8.9)
-    nokogiri (1.19.4)
+    nokogiri (1.19.5)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.4-x86_64-darwin)
+    nokogiri (1.19.5-x86_64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.4-x86_64-linux-gnu)
+    nokogiri (1.19.5-x86_64-linux-gnu)
       racc (~> 1.4)
     parallel (1.22.1)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    public_suffix (6.0.2)
+    public_suffix (7.0.5)
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.3.0)
@@ -123,7 +123,7 @@ DEPENDENCIES
   jekyll-sitemap (>= 1.4.0)
   jekyll-toc (~> 0.18, >= 0.18.0)
   liquid (~> 4.0, >= 4.0.4)
-  nokogiri (~> 1.19, >= 1.19.4)
+  nokogiri (~> 1.19)
   tzinfo-data
 
 BUNDLED WITH

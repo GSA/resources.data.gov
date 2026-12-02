@@ -10,26 +10,29 @@
     "dependencies": {
         "@uswds/uswds": "^3.14.0",
         "accessible-autocomplete": "^3.0.2",
-        "concurrently": "^10.0.6",
-        "cssnano": "^9.8.0",
+        "concurrently": "^10.0.7",
+        "cssnano": "^9.9.0",
         "fuse.js": "^7.5.0",
         "glossary-panel": "^1.0.0",
         "ini": "^7.0.0",
-        "js-yaml": "^5.4.3",
+        "js-yaml": "^5.5.0",
         "lodash.assign": "^4.2.0",
-        "node-notifier": "^11.0.0",
+        "node-notifier": "^12.1.0",
         "path": "^0.12.7",
-        "postcss": "^8.5.30",
-        "sass": "^1.105.1",
+        "postcss": "^8.5.32",
+        "sass": "^1.108.1",
         "smooth-scroll": "^16.1.3",
         "x64": "^1.0.0"
     },
     "scripts": {
-        "build": "npm run gulp && npm run merge-dcat-us-docs && npm run jekyll",
+        "build": "npm run gulp && npm run merge-dcat-us-docs && npm run fetch-harvester-openapi && npm run fetch-catalog-openapi && npm run jekyll",
+        "build-assets": "npm run gulp && npm run merge-dcat-us-docs && npm run fetch-harvester-openapi && npm run fetch-catalog-openapi",
         "gulp": "gulp",
         "jekyll": "bundle exec jekyll build",
         "merge-dcat-us-docs": "node scripts/merge-dcat-us-docs.js",
-        "pages": "npm i && npm run gulp",
+        "fetch-harvester-openapi": "node scripts/fetch-harvester-openapi.js",
+        "fetch-catalog-openapi": "node scripts/fetch-catalog-openapi.js",
+        "federalist": "npm run build-assets",
         "qa": "bundle exec htmlproofer --http-status-ignore \"301,302,401,403,429\" --check-html _site",
         "setup": "bundle install",
         "start": "concurrently \"npm run watch\" \"npm run merge-dcat-us-docs && bundle exec jekyll serve\"",
@@ -39,7 +42,7 @@
     "author": "Data.gov <datagovhelp@gsa.gov>",
     "license": "CC0-1.0",
     "devDependencies": {
-        "@babel/core": "^7.29.7",
+        "@babel/core": "^7.29.13",
         "@babel/plugin-transform-runtime": "^7.29.7",
         "@babel/preset-env": "^7.29.7",
         "@uswds/compile": "^1.3.2",
@@ -62,7 +65,6 @@
         },
         "sass": {
             "immutable": "5.1.9"
-        },
-        "picomatch": "2.3.2"
+        }
     }
 }
