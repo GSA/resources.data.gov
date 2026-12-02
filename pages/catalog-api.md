@@ -7,7 +7,7 @@ layout: page
   <div class="usa-alert__body">
     <h4 class="usa-alert__heading">Interactive API Documentation Available</h4>
     <p class="usa-alert__text">
-      Try our <a href="/catalog-api-interactive/">interactive API documentation</a> with live endpoint testing and automatically updated specifications. 
+      Try our <a href="https://catalog.data.gov/openapi/docs">interactive API documentation</a> with live endpoint testing and automatically updated specifications. 
       This page provides a guided overview; the interactive version shows all endpoints with complete technical details.
     </p>
   </div>
