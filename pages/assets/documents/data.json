@@ -8648,7 +8648,7 @@
       "@type": "dcat:Dataset",
       "title": "GSA Enterprise Data Inventory (EDI)",
       "description": "GSA Enterprise Data Inventory (EDI)",
-      "modified": "2026-11-30T14:11:49.266Z",
+      "modified": "2026-12-01T14:12:45.755Z",
       "accessLevel": "public",
       "identifier": "GSA-2015-11-13-01",
       "dataQuality": true,
@@ -8672,8 +8672,8 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/json",
-          "title": "11.30.26data.json",
-          "downloadURL": "https://inventory.data.gov/dataset/acf8e47e-24d2-4e4d-a786-847643f101fd/resource/cadf8eec-03f3-4fcb-af7e-baebf4166398/download/11.30.26data.json",
+          "title": "12.1.26data.json",
+          "downloadURL": "https://inventory.data.gov/dataset/acf8e47e-24d2-4e4d-a786-847643f101fd/resource/106a9b21-56fe-4bf3-ac37-cd2414062a71/download/12.1.26data.json",
           "license": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
@@ -20176,7 +20176,7 @@
       "@type": "dcat:Dataset",
       "title": "Networx Business Volume FY2026",
       "description": "The dataset represents the Networx Universal and Enterprise business volume of each government agency that has ordered telecommunications services from the Networx Contract, by Fiscal Year, Contract, Contract Vehicle, Agency and month for the Central and Direct billing accounts.",
-      "modified": "2026-09-10T15:02:18.197Z",
+      "modified": "2026-12-03T16:08:58.623Z",
       "accessLevel": "public",
       "identifier": "gsa-2026-03-11-01",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -20219,6 +20219,13 @@
           "mediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
           "title": "TotRevFY26_3rdQtr.xlsx",
           "downloadURL": "https://inventory.data.gov/dataset/ba38db92-d809-484e-bd85-dbe950b76c0f/resource/f347f46e-9665-4dda-ab07-8cdacf75ae11/download/totrevfy26_3rdqtr.xlsx",
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "title": "TotRevFY26_4thQtr.xlsx",
+          "downloadURL": "https://inventory.data.gov/dataset/ba38db92-d809-484e-bd85-dbe950b76c0f/resource/c18ab46e-1de5-48fc-8e3c-0c9c7f7de355/download/totrevfy26_4thqtr.xlsx",
           "license": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
