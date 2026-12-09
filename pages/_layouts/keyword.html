@@ -5,8 +5,8 @@ show_resource: true
 
 <h1 class="margin-top-0 padding-bottom-205">Results for "{{ page.keyword_name }}"</h1>
 
-{% assign all_resources = site.resources | concat: site.summaries | where_exp: "resource",
-"resource.tags | has_tag: page.keyword_name" | sort: "resource_name" | group_by: "category" | sort: "name" %}
+{% assign combined_resources = site.resources | concat: site.summaries %}
+{% assign all_resources = combined_resources | select_by_tag: page.keyword_name | sort: "resource_name" | group_by: "category" | sort: "name" %}
 
 <div>
   {% for group in all_resources %}
