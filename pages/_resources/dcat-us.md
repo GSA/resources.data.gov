@@ -17,9 +17,9 @@ tags:
 guidance_tags: ""
 format: ""
 details: >-
-  <div class="usa-alert usa-alert--warning margin-bottom-3">
+  <div class="usa-alert usa-alert--warning margin-bottom-3 no_toc_section">
     <div class="usa-alert__body">
-      <h3 class="usa-alert__heading">DCAT-US v1.1 is a legacy schema</h3>
+      <h4 class="usa-alert__heading">DCAT-US v1.1 is a legacy schema</h4>
       <p class="usa-alert__text">The current OMB-mandated federal metadata schema is <a href="../dcat-us3/">DCAT-US v3.0</a>. Agencies migrating from v1.1 should use the <a href="../dcat-us-3-migration/">DCAT-US v1.1 to v3.0 migration guide</a>. This v1.1 reference is kept for agencies that still maintain legacy catalogs.</p>
     </div>
   </div>
