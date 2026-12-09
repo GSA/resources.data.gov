@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: statistical-methodology
-publish: true
 resource_name: Federal Committee on Statistical Methodology
 description: The Federal Committee on Statistical Methodology (FCSM) is an
   interagency committee dedicated to improving the quality of Federal

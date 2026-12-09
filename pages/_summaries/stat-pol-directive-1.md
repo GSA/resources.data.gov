@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-pol-directive-1
-publish: true
 resource_name: "Statistical Policy Directive No. 1: Fundamental Responsibilities
   of Federal Statistical Agencies and Recognized Statistical Units"
 description: >-

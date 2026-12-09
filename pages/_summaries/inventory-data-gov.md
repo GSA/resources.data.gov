@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: inventory-data-gov
-publish: true
 resource_name: "inventory.data.gov "
 description: Inventory.data.gov is a tool for federal agencies to create and
   publish metadata catalogs. Login.gov is required to access this link.

@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: csv-to-api
-publish: true
 resource_name: CSV to API
 description: The CSV to API tool dynamically generates RESTful APIs from static
   CSVs. It provides JSON, XML, and HTML formats.

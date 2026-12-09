@@ -217,5 +217,4 @@ examples: ""
 link: ""
 layout: resource
 toc: true
-publish: true
 ---

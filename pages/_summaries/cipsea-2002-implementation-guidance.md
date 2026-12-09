@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: cipsea-2002-implementation-guidance
-publish: true
 resource_name: Implementation Guidance for the Title V of the E-Government Act,
   Confidential Information Protection and Statistical Efficiency Act of 2002
   (CIPSEA)

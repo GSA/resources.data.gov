@@ -4,7 +4,6 @@ guidance_tags:
 toc: true
 layout: resource
 slug: w3c
-publish: true
 resource_name: "World Wide Web Consortium (W3C) "
 description: "The World Wide Web Consortium (W3C) is an international community
   where member organizations, a full-time staff, and the public work together to

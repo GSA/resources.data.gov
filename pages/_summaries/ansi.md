@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: ansi
-publish: true
 resource_name: American National Standards Institute
 description: "The American National Standards Institute (ANSI) is a private,
   not-for-profit organization dedicated to supporting the U.S. voluntary

@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: cipsea-2002
-publish: true
 resource_name: Confidential Information Protection and Statistical Efficiency
   Act of 2002 (CIPSEA)
 description: >-

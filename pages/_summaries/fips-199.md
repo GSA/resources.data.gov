@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: fips-199
-publish: true
 resource_name: "FIPS 199: Standards for Security Categorization of Federal
   Information and Information Systems"
 description: "Federal Information Processing Standards publication by the

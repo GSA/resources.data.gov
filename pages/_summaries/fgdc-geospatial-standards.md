@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: fgdc-geospatial-standards
-publish: true
 resource_name: Federal Geographic Data Committee Geospatial Standards
 description: FGDC-endorsed geospatial standards that federal agencies should use when they collect, use or share geographic information, including through partners, grants and contracts.
 

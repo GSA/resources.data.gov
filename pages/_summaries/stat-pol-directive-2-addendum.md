@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-pol-directive-2-addendum
-publish: true
 resource_name: "Statistical Policy Directive No. 2 — Addendum: Standards and
   Guidelines for Cognitive Interviews "
 description: "This Addendum provides Standards and Guidelines for Conducting
