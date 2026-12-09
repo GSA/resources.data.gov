@@ -24,6 +24,7 @@ details: >-
     </div>
   </div>
 
+
   {: .vertical-headings}
 
   | Specification Name: | DCAT-US Schema v1.1 (Project Open Data Metadata Schema) |
