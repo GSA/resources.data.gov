@@ -10,3 +10,4 @@ _site
 .jekyll-cache/
 vendor/
 .bundle/
+specs/
