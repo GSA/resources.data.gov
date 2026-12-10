@@ -2,4 +2,10 @@
 version: v1.25.0
 # ignores vulnerabilities until expiry date; change duration by modifying expiry date
 ignore:
+  SNYK-JS-PICOMATCH-23050693:
+    - "*":
+        reason: >-
+          A fix was pushed into the master branch but not yet published. https://github.com/GSA/data.gov/issues/6595
+        expires: 2027-02-25T00:00:00.000Z
+        created: 2026-11-27T00:00:00.000Z
 patch: {}
