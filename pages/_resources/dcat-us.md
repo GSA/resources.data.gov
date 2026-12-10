@@ -1341,7 +1341,5 @@ examples: ""
 layout: resource
 toc: true
 link to resource: ""
-link: |-
-  * [Metadata Resources](../podm-field-mapping/)
-  * [DCAT](http://www.w3.org/TR/vocab-dcat/)
+link: ""
 ---
