@@ -3,7 +3,6 @@ guidance_tags: ''
 toc: true
 layout: resource
 slug: cdoc-zt-data-security
-publish: true
 resource_name: CDO Council and CISO Council Joint Guide on Federal Zero Trust Data Security
 description: Joint CDO Council and CISO Council guide, written by more than 30 agencies, to help practitioners put data security into practice using a zero trust framework, as OMB M-22-09 requires.
 source: Federal Chief Data Officer's Council

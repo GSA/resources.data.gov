@@ -390,17 +390,17 @@ details: |+
   </tr>
   <tr>
   <td markdown="span">N. Location of the data asset</td>
-  <td markdown="span">[Dataset](https://resources.data.gov/resources/dcat-us-3-dataset/) or [Distribution](https://resources.data.gov/standards/catalog/dcat-us-3/distribution/)</td>
+  <td markdown="span">[Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/) or [Distribution](https://resources.data.gov/standards/catalog/dcat-us-3/distribution/)</td>
   <td markdown="span">[spatial](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#spatial) or [accessURL](https://resources.data.gov/standards/catalog/dcat-us-3/distribution/#accessURL), [downloadURL](https://resources.data.gov/standards/catalog/dcat-us-3/distribution/#downloadURL)</td>
   </tr>
   <tr>
   <td markdown="span">O. Agency responsible</td>
-  <td markdown="span">[Dataset](https://resources.data.gov/resources/dcat-us-3-dataset/)</td>
+  <td markdown="span">[Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/)</td>
   <td markdown="span">[publisher](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#publisher), or [contributor](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#contributor)</td>
   </tr>
   <tr>
   <td markdown="span">P. Owner of the data asset</td>
-  <td markdown="span">[Dataset](https://resources.data.gov/resources/dcat-us-3-dataset/)</td>
+  <td markdown="span">[Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/)</td>
   <td markdown="span">[rightsHolder](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#rightsHolder), [publisher](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#publisher), [contactPoint](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/#contactPoint)</td>
   </tr>
   <tr>
@@ -417,7 +417,7 @@ details: |+
 
   ### Catalog {#catalog}
 
-  The [Catalog](https://resources.data.gov/resources/dcat-us-3-catalog/) class contains “a curated collection of metadata about datasets, data services, or other resources.”[^73] In the Catalog class, agencies can provide a comprehensive listing of data assets within the agency catalog,[^74] using the [dataset](https://resources.data.gov/standards/catalog/dcat-us-3/catalog/#dataset) property. Each listed dataset should include the minimum recommended properties for the [Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/) class, as detailed in the following section.[^75]
+  The [Catalog](https://resources.data.gov/standards/catalog/dcat-us-3/catalog/) class contains “a curated collection of metadata about datasets, data services, or other resources.”[^73] In the Catalog class, agencies can provide a comprehensive listing of data assets within the agency catalog,[^74] using the [dataset](https://resources.data.gov/standards/catalog/dcat-us-3/catalog/#dataset) property. Each listed dataset should include the minimum recommended properties for the [Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/) class, as detailed in the following section.[^75]
 
   The following table delineates the minimum recommended properties for the [Catalog](https://resources.data.gov/standards/catalog/dcat-us-3/catalog/) class, and indicates whether each property is related to DCAT-US v3.0 technical requirements, M-25-05 metadata requirements, or recommended as best practice. The property links point to the [full technical reference documentation](https://resources.data.gov/standards/catalog/dcat-us-3/catalog/) for the Catalog class, which provides detailed instructions for how each property should be populated.
 
@@ -1398,7 +1398,7 @@ details: |+
   <tr>
   <td markdown="span">[servesDataset](https://resources.data.gov/standards/catalog/dcat-us-3/quality-governance/#data-service--servesDataset)</td>
   <td markdown="span">Best Practice</td>
-  <td markdown="span">Identifies the datasets the data service provides access to, using the [Dataset](https://resources.data.gov/resources/dcat-us-3-dataset/) class.</td>
+  <td markdown="span">Identifies the datasets the data service provides access to, using the [Dataset](https://resources.data.gov/standards/catalog/dcat-us-3/dataset/) class.</td>
   </tr>
   <tr>
   <td markdown="span">[accessRights](https://resources.data.gov/standards/catalog/dcat-us-3/quality-governance/#data-service--accessRights)</td>
@@ -2986,5 +2986,4 @@ examples: ""
 link: ""
 layout: resource
 toc: true
-publish: true
 ---

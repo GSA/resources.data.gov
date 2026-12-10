@@ -21,6 +21,6 @@ Resources.data.gov was originally launched in July 2019 and the [Evidence Act Or
 
 The following policy documents describe the requirements for resources.data.gov.
 
-* [OMB Circular A-130, “Managing Federal Information as a Strategic Resource”](https://obamawhitehouse.archives.gov/sites/default/files/omb/assets/OMB/circulars/a130/a130revised.pdf) (July 28, 2016)
-* [OMB M-13-13, "Open Data Policy – Managing Information as an Asset"](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2013/m-13-13.pdf) (May 9, 2013)
+* [OMB Circular A-130, “Managing Federal Information as a Strategic Resource”](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A130/a130revised.pdf) (July 28, 2016)
+* [OMB M-25-05, "Phase 2 Implementation of the Foundations for Evidence-Based Policymaking Act of 2018: Open Government Data Access and Management Guidance"](https://www.whitehouse.gov/wp-content/uploads/2025/01/M-25-05-Phase-2-Implementation-of-the-Foundations-for-Evidence-Based-Policymaking-Act-of-2018-Open-Government-Data-Access-and-Management-Guidance.pdf) (January 15, 2025). M-25-05 rescinded OMB M-13-13, which previously described the requirements for this repository.
 * [OMB M-19-23 "Phase 1 Implementation of the Foundations for Evidence-Based Policymaking Act of 2018: Learning Agendas, Personnel, and Planning Guidance"](https://www.whitehouse.gov/wp-content/uploads/2019/07/M-19-23.pdf) (July 10, 2019)

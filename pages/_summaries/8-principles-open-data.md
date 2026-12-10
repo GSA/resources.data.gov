@@ -4,7 +4,6 @@ guidance_tags:
 toc: true
 layout: resource
 slug: 8-principles-open-data
-publish: true
 resource_name: Annotated 8 Principles of Open Government Data
 description: "Outlines 8 principles for best practices for government open data,
   formed by open government advocates in 2007 and cross-referenced with

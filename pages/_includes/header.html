@@ -22,12 +22,20 @@
             <ul id="basic-nav-section-{{ forloop.index }}" class="usa-nav__submenu">
               {% for subnav in _section.children %}
                 <li class="usa-nav__submenu-item">
-                  <a href="{{ subnav.url | prepend: site.baseurl }}">{{ subnav.text | escape }}</a>
+                  {% if subnav.url contains "://" %}
+                    <a href="{{ subnav.url }}">{{ subnav.text | escape }}</a>
+                  {% else %}
+                    <a href="{{ subnav.url | relative_url }}">{{ subnav.text | escape }}</a>
+                  {% endif %}
                 </li>
               {% endfor %}
             </ul>
           {% else %}
-            <a class="usa-nav__link{% if page.primary_nav_section == _section.text %} usa-current{% endif %}" href="{{ _section.url | prepend: site.baseurl }}"><span>{{ _section.text | escape }}</span></a>
+            {% if _section.url contains "://" %}
+              <a class="usa-nav__link{% if page.primary_nav_section == _section.text %} usa-current{% endif %}" href="{{ _section.url }}"><span>{{ _section.text | escape }}</span></a>
+            {% else %}
+              <a class="usa-nav__link{% if page.primary_nav_section == _section.text %} usa-current{% endif %}" href="{{ _section.url | relative_url }}"><span>{{ _section.text | escape }}</span></a>
+            {% endif %}
           {% endif %}
         </li>
         {% endfor %}

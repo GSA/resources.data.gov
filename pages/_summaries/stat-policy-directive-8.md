@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-policy-directive-8
-publish: true
 resource_name: "Statistical Policy Directive No. 8: North American Industry
   Classification System (NAICS)/Standard Industrial Classification (SIC)"
 description: >-

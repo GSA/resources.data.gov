@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-pol-directive-2
-publish: true
 resource_name: "Statistical Policy Directive No. 2: Standards and Guidelines for
   Statistical Surveys"
 description: >-

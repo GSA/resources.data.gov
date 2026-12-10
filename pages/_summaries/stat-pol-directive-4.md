@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-pol-directive-4
-publish: true
 resource_name: "Statistical Policy Directive No. 4: Release and Dissemination of
   Statistical Products Produced by Federal Statistical Agencies"
 description: >-

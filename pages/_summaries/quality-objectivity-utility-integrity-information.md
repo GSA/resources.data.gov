@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: quality-objectivity-utility-integrity-information
-publish: true
 resource_name: Guidelines for Ensuring and Maximizing the Quality, Objectivity,
   Utility, and Integrity of Information Disseminated by Federal Agencies
 description: >-

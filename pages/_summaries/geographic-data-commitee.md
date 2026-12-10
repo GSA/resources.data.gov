@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: geographic-data-commitee
-publish: true
 resource_name: Federal Geographic Data Committee
 description: The Federal Geographic Data Committee (FGDC) provides executive,
   managerial, and advisory direction and oversight for geospatial decisions and

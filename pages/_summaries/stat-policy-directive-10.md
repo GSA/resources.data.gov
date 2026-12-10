@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: stat-policy-directive-10
-publish: true
 resource_name: "Statistical Policy Directive No. 10: Standard Occupational
   Classification (SOC)"
 description: "Announces OMB's final decision for the 2018 revision of

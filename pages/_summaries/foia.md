@@ -3,7 +3,6 @@ guidance_tags: ""
 toc: true
 layout: resource
 slug: foia
-publish: true
 resource_name: FOIA.gov
 description: The public-facing site for Freedom of Information Act (FOIA) requests.
 source: foia.gov
