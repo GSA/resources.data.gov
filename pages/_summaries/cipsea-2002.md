@@ -6,14 +6,18 @@ slug: cipsea-2002
 resource_name: Confidential Information Protection and Statistical Efficiency
   Act of 2002 (CIPSEA)
 description: >-
-  An Act to enhance the management and promotion of electronic government
-  services and
-
-  processes by establishing a Federal Chief Information Officer within the Office of Management and Budget, and by establishing a broad framework of measures that require using Internet-based information technology to enhance citizen access to Government information and services, and for other purposes. Dated December 17, 2002. 
+  Protects information collected for exclusively statistical purposes from
+  disclosure for non-statistical uses and sets confidentiality and penalty
+  requirements for agencies and statistical agencies that collect such
+  information. Originally enacted in 2002 as Title V of the E-Government
+  Act; reenacted and amended by Title III of the Foundations for
+  Evidence-Based Policymaking Act of 2018 (CIPSEA 2018), now codified at 44
+  U.S.C. 3561-3576. This entry links the current codification.
 source: Public law
 category: Guidance
 tags:
   - data standards
-format: PDF (72 pages)
-link: https://www.govinfo.gov/content/pkg/STATUTE-116/pdf/STATUTE-116-Pg2899.pdf
+  - privacy
+format: PDF
+link: https://www.govinfo.gov/content/pkg/USCODE-2024-title44/pdf/USCODE-2024-title44-chap35-subchapIII.pdf
 ---

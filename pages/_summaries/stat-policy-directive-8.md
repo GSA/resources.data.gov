@@ -9,11 +9,11 @@ description: >-
   The North American Industry Classification System (NAICS) is a system for
   classifying establishments
 
-  (individual business locations) by type of economic activity. This announces OMB's adoption of NAICS revisions. Dated August 8, 2016. 
+  (individual business locations) by type of economic activity, maintained by OMB with the Census Bureau. A 2027 revision is in progress.
 source: Office of Management and Budget
 category: Guidance
 tags:
   - data standards
-format: PDF (2 pages)
-link: https://www.federalregister.gov/documents/2021/07/02/2021-14249/north-american-industry-classification-system-naics-updates-for-2022-update-of-statistical-policy
+format: Website
+link: https://www.census.gov/naics/
 ---
