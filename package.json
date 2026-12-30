@@ -34,6 +34,7 @@
         "qa": "bundle exec htmlproofer --http-status-ignore \"301,302,401,403,429\" --check-html _site",
         "setup": "bundle install",
         "start": "concurrently \"npm run watch\" \"npm run merge-dcat-us-docs && bundle exec jekyll serve\"",
+        "test:footer": "node --test scripts/footer.test.js",
         "test": "bundle exec htmlproofer --check-html --disable-external _site",
         "watch": "gulp watch"
     },
