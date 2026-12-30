@@ -979,7 +979,7 @@ details: >-
 
   **Accepted Values** | Array of strings
 
-  **Usage Notes** | This should adhere to the [RFC 5646](http://tools.ietf.org/html/rfc5646) standard. This [language subtag lookup](http://rishida.net/utils/subtags/) provides a good tool for checking and verifying language codes. A language tag is comprised of either one or two parts, the language subtag (such as en for English, sp for Spanish, wo for Wolof) and the regional subtag (such as US for United States, GB for Great Britain, MX for Mexico), separated by a hyphen. Regional subtags should only be provided when needed to distinguish a language tag from another one (such as American vs. British English).
+  **Usage Notes** | Use language tags that follow [RFC 5646](https://www.rfc-editor.org/rfc/rfc5646). Use the [language subtag lookup](https://r12a.github.io/app-subtags/) to check language subtags such as en for English, es for Spanish, and wo for Wolof. Add a region subtag only when needed to distinguish regional varieties. For example, use `es-MX` for Spanish as used in Mexico.
 
   **Example** |  `{"language":["en-US"]}` or if multiple languages, `{"language":["es-MX","wo","nv","en-US"]}` 
 
