@@ -1,4 +1,5 @@
-<footer class="usa-footer usa-footer--slim" role="contentinfo">
+<footer>
+<div class="usa-footer usa-footer--slim">
     {% unless page.no_top_link %}
     <div class="grid-container usa-footer__return-to-top">
         <a href="#main-content">Return to top</a>
@@ -14,20 +15,12 @@
                         src="{{ '/assets/img/eop-omb.png' | relative_url }}"
                         alt="Office of Management and Budget"
                 /></a>
-                <div class="separator display-flex flex-align-center">
-                    <a href="https://www.gsa.gov"
-                        ><img
-                            class="width-10 display-block"
-                            src="{{ '/assets/img/gsa-logo.png' | relative_url }}"
-                            alt="General Services Administration"
-                    /></a>
-                </div>
             </div>
             <div class="grid-row">
                 <div class="desktop:grid-col-10">
                     <div class="font-sans-2xs">
                         <p class="margin-top-0">
-                            The webpage is maintained by the <a href="">Data.gov</a> Program in <a href="https://tts.gsa.gov/">GSA TTS</a>,
+                            The webpage is maintained by the <a href="">Data.gov</a> Program in the <a href="https://www.gsa.gov/">U.S. General Services Administration</a>
                             and the <a href="https://www.whitehouse.gov/omb/">Office of Management and Budget (OMB)</a>.
                         </p>
                         <p>
@@ -59,4 +52,6 @@
             </div>
         </div>
     </div>
+</div>
+{% include identifier.html %}
 </footer>
