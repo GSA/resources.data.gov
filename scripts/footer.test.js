@@ -69,6 +69,6 @@ describe('GSA Identifier footer', () => {
         const css = fs.readFileSync(path.join(SITE, 'assets', 'uswds', 'css', 'styles.css'), 'utf8');
         assert.ok(/body\s*\{[^}]*min-height:\s*100vh/.test(css), 'body needs min-height: 100vh');
         assert.ok(/body\s*\{[^}]*flex-direction:\s*column/.test(css), 'body needs a column flex layout');
-        assert.ok(/#main-content\s*\{[^}]*flex:\s*1 0 auto/.test(css), 'main content needs to grow');
+        assert.ok(/\[role=["']?main["']?\]\s*\{[^}]*flex:\s*1 0 auto/.test(css), 'main content needs to grow');
     });
 });
