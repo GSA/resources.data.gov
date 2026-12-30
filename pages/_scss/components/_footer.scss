@@ -4,3 +4,14 @@
 .usa-footer__secondary-section a:visited {
   @include u-text("white");
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body > [role="main"] {
+  flex: 1 0 auto;
+}
